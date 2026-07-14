@@ -1,0 +1,290 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>FAQ - KnowledgeBase AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#ffdad6",
+                      "surface-bright": "#39393b",
+                      "on-surface": "#e5e1e4",
+                      "on-secondary-fixed-variant": "#004c6e",
+                      "tertiary": "#ffb783",
+                      "surface-container": "#201f21",
+                      "surface-container-high": "#2a2a2c",
+                      "on-primary-fixed-variant": "#2f2ebe",
+                      "on-tertiary": "#4f2500",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "surface-variant": "#353437",
+                      "on-tertiary-fixed": "#301400",
+                      "tertiary-container": "#d97721",
+                      "secondary-fixed-dim": "#89ceff",
+                      "surface-tint": "#c0c1ff",
+                      "surface-container-low": "#1b1b1d",
+                      "surface-dim": "#131315",
+                      "on-secondary": "#00344d",
+                      "tertiary-fixed": "#ffdcc5",
+                      "secondary-fixed": "#c9e6ff",
+                      "inverse-primary": "#494bd6",
+                      "background": "#131315",
+                      "on-tertiary-fixed-variant": "#703700",
+                      "on-primary-fixed": "#07006c",
+                      "on-secondary-fixed": "#001e2f",
+                      "error-container": "#93000a",
+                      "outline-variant": "#464554",
+                      "surface-container-highest": "#353437",
+                      "surface": "#131315",
+                      "secondary": "#89ceff",
+                      "on-primary-container": "#0d0096",
+                      "on-secondary-container": "#00344e",
+                      "outline": "#908fa0",
+                      "primary-fixed": "#e1e0ff",
+                      "on-primary": "#1000a9",
+                      "on-error": "#690005",
+                      "primary": "#c0c1ff",
+                      "secondary-container": "#00a2e6",
+                      "inverse-on-surface": "#303032",
+                      "tertiary-fixed-dim": "#ffb783",
+                      "inverse-surface": "#e5e1e4",
+                      "surface-container-lowest": "#0e0e10",
+                      "on-surface-variant": "#c7c4d7",
+                      "on-tertiary-container": "#452000",
+                      "primary-container": "#8083ff",
+                      "on-background": "#e5e1e4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "container-max": "800px",
+                      "section-gap": "80px",
+                      "stack-md": "24px",
+                      "stack-sm": "12px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "h2": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ],
+                      "h1": [
+                              "Manrope"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "h3": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "h2": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h3": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col pt-16">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 w-full z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 h-16 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-white">Laurier Robotics Innovation Student Society</div>
+<nav class="hidden md:flex space-x-8">
+<a class="font-manrope text-sm font-medium tracking-tight text-zinc-400 hover:text-indigo-400 transition-colors duration-200" href="#"><br></a>
+<a class="font-manrope text-sm font-medium tracking-tight text-zinc-400 hover:text-indigo-400 transition-colors duration-200" href="#"><br></a>
+<a class="font-manrope text-sm font-medium tracking-tight text-zinc-400 hover:text-indigo-400 transition-colors duration-200" href="#"><br></a>
+<a class="font-manrope text-sm font-medium tracking-tight text-indigo-400 border-b-2 border-indigo-500 pb-1" href="#"><br></a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="font-manrope text-sm font-medium tracking-tight text-zinc-400 hover:text-indigo-400 transition-colors duration-200 active:scale-95 duration-150"><br></button>
+</div>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center w-full px-4 sm:px-8 py-section-gap">
+<!-- Hero Section -->
+<section class="w-full max-w-container-max text-center mb-section-gap">
+<h1 class="font-h1 text-h1 text-on-surface mb-stack-sm">Let Me Answer Your Questions!</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">Search or select any question you may have below</p>
+<div class="relative w-full max-w-2xl mx-auto group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant group-focus-within:text-primary transition-colors z-10" data-icon="search">search</span>
+<input class="w-full bg-surface-container-high border border-surface-container-highest rounded-full py-4 pl-12 pr-6 text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all shadow-sm focus:bg-surface-container-lowest font-body-lg text-body-lg" placeholder="Search for answers..." type="text">
+</div>
+</section>
+<!-- Categories & FAQ Grid -->
+<section class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Category: Getting Started -->
+<div class="flex flex-col space-y-stack-sm">
+<div class="flex items-center space-x-2 mb-2">
+<span class="material-symbols-outlined text-tertiary-container" data-icon="precision_manufacturing">precision_manufacturing</span>
+<h2 class="font-h3 text-h3 text-on-surface">Robotics Basics</h2>
+</div>
+<!-- FAQ Card 1 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">How do I start with VEX?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A beginner guide to vex systems and how to configure a new robot!</p>
+</div>
+<!-- FAQ Card 2 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">How do I invite team members?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A quick guide to adding teamembers and managing roles within your workspace.</p>
+</div>
+</div>
+<!-- Category: Account -->
+<div class="flex flex-col space-y-stack-sm">
+<div class="flex items-center space-x-2 mb-2">
+<span class="material-symbols-outlined text-secondary" data-icon="groups">groups</span>
+<h2 class="font-h3 text-h3 text-on-surface">Competitions &amp; Teams</h2>
+</div>
+<!-- FAQ Card 3 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">Upcoming robotics events</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Stay updated on events, workshops, and local robotics competitions.</p>
+</div>
+<!-- FAQ Card 4 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">Upcoming Project Oppurtunities</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">View and apply for intresting projects to build you skills and&nbsp;</p>
+</div>
+</div>
+<!-- Category: Billing -->
+<div class="flex flex-col space-y-stack-sm">
+<div class="flex items-center space-x-2 mb-2">
+<span class="material-symbols-outlined text-error" data-icon="handyman">handyman</span>
+<h2 class="font-h3 text-h3 text-on-surface">Equipment &amp; Labs</h2>
+</div>
+<!-- FAQ Card 5 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">Safety protocols for the lab</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Mandatory safety training and guidelines for using high-power tools.</p>
+</div>
+<!-- FAQ Card 6 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-6 hover:border-primary/50 hover:bg-surface-container transition-all cursor-pointer group">
+<h3 class="font-body-lg text-body-lg font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">How to upgrade or downgrade</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Instructions on changing your current subscription tier and what it entails.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Modal Overlay (Hidden state represented structurally, usually toggled via JS, but styled here for demonstration) -->
+<!-- In a real scenario, this would have 'hidden' class by default. Removing it here to show design. -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-background/80 backdrop-blur-md hidden">
+<div class="bg-surface-container border border-surface-container-highest rounded-xl shadow-2xl w-full max-w-2xl overflow-hidden flex flex-col">
+<!-- Modal Header -->
+<div class="flex items-start justify-between p-6 border-b border-surface-container-highest">
+<h2 class="font-h2 text-h2 text-on-surface pr-4">What is KnowledgeBase AI?</h2>
+<button class="text-outline-variant hover:text-on-surface transition-colors p-1 rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-6 overflow-y-auto max-h-[614px] text-on-surface-variant font-body-md text-body-md space-y-4">
+<p class="">KnowledgeBase AI is an advanced, intelligent platform designed to streamline how organizations store, retrieve, and interact with their internal documentation and customer-facing FAQs.</p>
+<p class="">By leveraging cutting-edge natural language processing, it allows users to ask questions in plain English and receive precise, context-aware answers instantly, reducing the time spent searching through scattered documents.</p>
+<div class="bg-surface-container-low p-4 rounded-lg border border-surface-container-highest mt-4 flex items-start space-x-3">
+<span class="material-symbols-outlined text-secondary mt-0.5" data-icon="lightbulb">lightbulb</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block mb-1">Pro Tip</span>
+<span class="text-sm">Use specific keywords in the main search bar to get faster, more accurate results.</span>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-6 border-t border-surface-container-highest bg-surface-container-low flex justify-between items-center">
+<div class="flex items-center space-x-2 text-sm text-on-surface-variant">
+<span class="">Was this helpful?</span>
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-base" data-icon="thumb_up">thumb_up</span></button>
+<button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-base" data-icon="thumb_down">thumb_down</span></button>
+</div>
+<button class="font-label-sm text-label-sm bg-surface-container-highest text-on-surface px-4 py-2 rounded-lg hover:bg-outline-variant transition-colors">Close</button>
+</div>
+</div>
+</div>
+<!-- Footer Component -->
+<footer class="w-full border-t border-zinc-900 bg-zinc-950 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-12 px-8 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-white mb-4 md:mb-0"><br></div>
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-4 md:mb-0">
+<a class="font-manrope text-xs text-zinc-600 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><br></a>
+<a class="font-manrope text-xs text-zinc-600 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><br></a>
+<a class="font-manrope text-xs text-zinc-600 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><br></a>
+<a class="font-manrope text-xs text-zinc-600 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#"><br></a>
+</nav>
+<div class="font-manrope text-xs text-zinc-500"><br></div>
+</div>
+</footer>
+
+
+</body></html>
